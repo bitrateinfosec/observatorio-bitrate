@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-28T19:05:25Z",
+ "generated_at": "2026-11-28T20:58:49Z",
  "totals": {
-  "victims": 232,
-  "victims_30d": 11,
+  "victims": 233,
+  "victims_30d": 12,
   "victims_prev_30d": 11,
-  "victims_7d": 1,
+  "victims_7d": 2,
   "victims_prev_7d": 4,
-  "groups": 77,
-  "groups_30d": 7,
+  "groups": 78,
+  "groups_30d": 8,
   "groups_prev_30d": 8,
   "iocs": 50,
   "iocs_7d": 19,
@@ -60,7 +60,7 @@
   },
   {
    "month": "2026-11",
-   "count": 8,
+   "count": 9,
    "partial": true
   }
  ],
@@ -158,15 +158,15 @@
    "count": 2
   },
   {
+   "name": "puppeteer",
+   "count": 1
+  },
+  {
    "name": "soulgroup",
    "count": 1
   },
   {
    "name": "aoqin",
-   "count": 1
-  },
-  {
-   "name": "play",
    "count": 1
   }
  ],
@@ -177,7 +177,7 @@
   },
   {
    "name": "Tecnología",
-   "count": 25
+   "count": 26
   },
   {
    "name": "Salud",
@@ -235,7 +235,7 @@
   },
   {
    "name": "Tecnología",
-   "count": 9
+   "count": 10
   },
   {
    "name": "Agro y alimentos",
