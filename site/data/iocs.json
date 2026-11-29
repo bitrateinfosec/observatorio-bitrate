@@ -1,5 +1,17 @@
 [
  {
+  "value": "http://190.104.195.210:16214/bin.sh",
+  "ioc_type": "url",
+  "threat": "malware_download",
+  "malware": "hajime",
+  "asn": 11014,
+  "as_name": "CPS",
+  "reason": "IP geolocalizada en AR",
+  "source": "urlhaus",
+  "reference": "https://urlhaus.abuse.ch/url/4080929/",
+  "first_seen": "2026-11-29T17:06:11"
+ },
+ {
   "value": "http://181.117.210.108:5315/bin.sh",
   "ioc_type": "url",
   "threat": "malware_download",

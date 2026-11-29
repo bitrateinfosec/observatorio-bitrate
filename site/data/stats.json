@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T16:59:51Z",
+ "generated_at": "2026-11-29T19:07:37Z",
  "totals": {
   "victims": 233,
   "victims_30d": 12,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 8,
   "groups_prev_30d": 8,
-  "iocs": 59,
-  "iocs_7d": 24,
+  "iocs": 60,
+  "iocs_7d": 25,
   "iocs_prev_7d": 13
  },
  "timeline": [
@@ -268,6 +268,10 @@
    "count": 5
   },
   {
+   "name": "AS11014 CPS",
+   "count": 3
+  },
+  {
    "name": "AS11664 Techtel LMDS Comunicaciones Interactivas S.A.",
    "count": 3
   },
@@ -280,10 +284,6 @@
    "count": 3
   },
   {
-   "name": "AS11014 CPS",
-   "count": 2
-  },
-  {
    "name": "AS16814 NSS S.A.",
    "count": 2
   }
@@ -291,7 +291,7 @@
  "malware": [
   {
    "name": "hajime",
-   "count": 12
+   "count": 13
   },
   {
    "name": "Mozi",
