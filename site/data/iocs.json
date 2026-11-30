@@ -1,5 +1,29 @@
 [
  {
+  "value": "http://216.244.199.249:57445/i",
+  "ioc_type": "url",
+  "threat": "payload_delivery",
+  "malware": "Mozi",
+  "asn": 10617,
+  "as_name": "SION S.A",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2060868/",
+  "first_seen": "2026-11-30T06:29:36"
+ },
+ {
+  "value": "149.50.143.199:80",
+  "ioc_type": "ip:port",
+  "threat": "botnet_cc",
+  "malware": "Unknown malware",
+  "asn": 27823,
+  "as_name": "Dattatec.com",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2061017/",
+  "first_seen": "2026-11-30T06:23:48"
+ },
+ {
   "value": "http://190.104.195.210:16214/bin.sh",
   "ioc_type": "url",
   "threat": "malware_download",
