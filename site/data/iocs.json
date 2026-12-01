@@ -1,5 +1,53 @@
 [
  {
+  "value": "http://190.111.112.94:42174/Mozi.m",
+  "ioc_type": "url",
+  "threat": "malware_download",
+  "malware": "dakkatoni, Mozi",
+  "asn": 11514,
+  "as_name": "Transdatos",
+  "reason": "IP geolocalizada en AR",
+  "source": "urlhaus",
+  "reference": "https://urlhaus.abuse.ch/url/4085539/",
+  "first_seen": "2026-12-01T19:33:06"
+ },
+ {
+  "value": "http://190.111.112.94:42174/bin.sh",
+  "ioc_type": "url",
+  "threat": "malware_download",
+  "malware": "dakkatoni, Mozi",
+  "asn": 11514,
+  "as_name": "Transdatos",
+  "reason": "IP geolocalizada en AR",
+  "source": "urlhaus",
+  "reference": "https://urlhaus.abuse.ch/url/4085540/",
+  "first_seen": "2026-12-01T19:33:06"
+ },
+ {
+  "value": "http://190.111.112.94:42174/.i",
+  "ioc_type": "url",
+  "threat": "malware_download",
+  "malware": "dakkatoni, Mozi",
+  "asn": 11514,
+  "as_name": "Transdatos",
+  "reason": "IP geolocalizada en AR",
+  "source": "urlhaus",
+  "reference": "https://urlhaus.abuse.ch/url/4085519/",
+  "first_seen": "2026-12-01T19:31:06"
+ },
+ {
+  "value": "http://190.111.112.94:42174/i",
+  "ioc_type": "url",
+  "threat": "malware_download",
+  "malware": "Mozi",
+  "asn": 11514,
+  "as_name": "Transdatos",
+  "reason": "IP geolocalizada en AR",
+  "source": "urlhaus",
+  "reference": "https://urlhaus.abuse.ch/url/4085483/",
+  "first_seen": "2026-12-01T18:32:08"
+ },
+ {
   "value": "lauramarrone.ar",
   "ioc_type": "domain",
   "threat": "payload_delivery",

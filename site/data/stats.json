@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:11:04Z",
+ "generated_at": "2026-12-01T20:16:45Z",
  "totals": {
   "victims": 233,
   "victims_30d": 9,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 7,
   "groups_prev_30d": 9,
-  "iocs": 63,
-  "iocs_7d": 24,
+  "iocs": 67,
+  "iocs_7d": 28,
   "iocs_prev_7d": 10
  },
  "timeline": [
@@ -256,6 +256,10 @@
  ],
  "top_asns": [
   {
+   "name": "AS11514 Transdatos",
+   "count": 7
+  },
+  {
    "name": "AS266702 MEGALINK S.R.L.",
    "count": 7
   },
@@ -280,10 +284,6 @@
    "count": 3
   },
   {
-   "name": "AS11514 Transdatos",
-   "count": 3
-  },
-  {
    "name": "AS40861 Paradise Networks LLC",
    "count": 3
   }
@@ -295,7 +295,7 @@
   },
   {
    "name": "Mozi",
-   "count": 10
+   "count": 11
   },
   {
    "name": "Unknown Loader",
@@ -314,11 +314,11 @@
    "count": 4
   },
   {
-   "name": "Unknown Webinject",
+   "name": "dakkatoni, Mozi",
    "count": 3
   },
   {
-   "name": "DCRat",
+   "name": "Unknown Webinject",
    "count": 3
   }
  ]
