@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T06:16:46Z",
+ "generated_at": "2026-12-02T08:54:12Z",
  "totals": {
   "victims": 233,
   "victims_30d": 9,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 7,
   "groups_prev_30d": 9,
-  "iocs": 68,
-  "iocs_7d": 27,
+  "iocs": 69,
+  "iocs_7d": 28,
   "iocs_prev_7d": 10
  },
  "timeline": [
@@ -256,16 +256,16 @@
  ],
  "top_asns": [
   {
+   "name": "AS10617 SION S.A",
+   "count": 7
+  },
+  {
    "name": "AS11514 Transdatos",
    "count": 7
   },
   {
    "name": "AS266702 MEGALINK S.R.L.",
    "count": 7
-  },
-  {
-   "name": "AS10617 SION S.A",
-   "count": 6
   },
   {
    "name": "AS7303 Telecom Argentina S.A.",

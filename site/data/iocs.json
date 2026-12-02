@@ -1,5 +1,17 @@
 [
  {
+  "value": "http://200.81.161.26:49974/i",
+  "ioc_type": "url",
+  "threat": "payload_delivery",
+  "malware": "Mirai",
+  "asn": 10617,
+  "as_name": "SION S.A",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2065072/",
+  "first_seen": "2026-12-02T06:21:02"
+ },
+ {
   "value": "149.50.143.199:8787",
   "ioc_type": "ip:port",
   "threat": "botnet_cc",
