@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:55:56Z",
+ "generated_at": "2026-12-02T02:27:22Z",
  "totals": {
   "victims": 233,
   "victims_30d": 9,
@@ -10,7 +10,7 @@
   "groups_30d": 7,
   "groups_prev_30d": 9,
   "iocs": 67,
-  "iocs_7d": 28,
+  "iocs_7d": 26,
   "iocs_prev_7d": 10
  },
  "timeline": [
@@ -109,7 +109,7 @@
  "top_groups_12m": [
   {
    "name": "qilin",
-   "count": 33
+   "count": 32
   },
   {
    "name": "thegentlemen",
@@ -215,7 +215,7 @@
  "sectors_12m": [
   {
    "name": "Industria",
-   "count": 19
+   "count": 18
   },
   {
    "name": "Comercio",
