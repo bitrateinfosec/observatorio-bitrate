@@ -1,5 +1,17 @@
 [
  {
+  "value": "decoce.com.ar",
+  "ioc_type": "domain",
+  "threat": "payload_delivery",
+  "malware": "IClickFix",
+  "asn": null,
+  "as_name": null,
+  "reason": "dominio .ar",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2068275/",
+  "first_seen": "2026-12-03T13:29:10"
+ },
+ {
   "value": "http://200.81.161.26:49974/i",
   "ioc_type": "url",
   "threat": "payload_delivery",
