@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-03T23:57:41Z",
+ "generated_at": "2026-12-04T02:32:14Z",
  "totals": {
-  "victims": 233,
-  "victims_30d": 9,
+  "victims": 234,
+  "victims_30d": 10,
   "victims_prev_30d": 13,
-  "victims_7d": 1,
-  "victims_prev_7d": 2,
+  "victims_7d": 2,
+  "victims_prev_7d": 1,
   "groups": 78,
-  "groups_30d": 7,
+  "groups_30d": 8,
   "groups_prev_30d": 9,
   "iocs": 70,
-  "iocs_7d": 28,
-  "iocs_prev_7d": 11
+  "iocs_7d": 26,
+  "iocs_prev_7d": 13
  },
  "timeline": [
   {
@@ -60,14 +60,14 @@
   },
   {
    "month": "2026-12",
-   "count": 0,
+   "count": 1,
    "partial": true
   }
  ],
  "top_groups": [
   {
    "name": "qilin",
-   "count": 40
+   "count": 41
   },
   {
    "name": "thegentlemen",
@@ -109,7 +109,7 @@
  "top_groups_12m": [
   {
    "name": "qilin",
-   "count": 32
+   "count": 33
   },
   {
    "name": "thegentlemen",
@@ -154,6 +154,10 @@
    "count": 3
   },
   {
+   "name": "qilin",
+   "count": 1
+  },
+  {
    "name": "puppeteer",
    "count": 1
   },
@@ -163,10 +167,6 @@
   },
   {
    "name": "soulgroup",
-   "count": 1
-  },
-  {
-   "name": "aoqin",
    "count": 1
   }
  ],
@@ -197,7 +197,7 @@
   },
   {
    "name": "Finanzas",
-   "count": 16
+   "count": 17
   },
   {
    "name": "Sector público",
@@ -251,7 +251,7 @@
   },
   {
    "name": "Finanzas",
-   "count": 4
+   "count": 5
   }
  ],
  "top_asns": [

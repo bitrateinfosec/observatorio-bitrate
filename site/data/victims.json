@@ -1,5 +1,15 @@
 [
  {
+  "id": "4689bbf20736e2a6",
+  "name": "Negofin SAECA",
+  "group_name": "qilin",
+  "sector": "Finanzas",
+  "website": "www.negofin.com",
+  "published": "2026-12-03T00:00:00",
+  "discovered": "2026-12-03T22:12:32",
+  "first_seen": "2026-12-04T02:32:11Z"
+ },
+ {
   "id": "441a4ad0161d41ea",
   "name": "netprevencion.app",
   "group_name": "puppeteer",
