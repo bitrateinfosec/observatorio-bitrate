@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T07:28:07Z",
+ "generated_at": "2026-12-05T09:05:37Z",
  "totals": {
   "victims": 236,
   "victims_30d": 10,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 11,
-  "iocs": 71,
-  "iocs_7d": 25,
+  "iocs": 72,
+  "iocs_7d": 26,
   "iocs_prev_7d": 15
  },
  "timeline": [
@@ -272,12 +272,12 @@
    "count": 5
   },
   {
-   "name": "AS27823 Dattatec.com",
+   "name": "AS11014 CPS",
    "count": 4
   },
   {
-   "name": "AS11014 CPS",
-   "count": 3
+   "name": "AS27823 Dattatec.com",
+   "count": 4
   },
   {
    "name": "AS11664 Techtel LMDS Comunicaciones Interactivas S.A.",

@@ -1,5 +1,17 @@
 [
  {
+  "value": "http://190.104.195.210:16214/Mozi.m",
+  "ioc_type": "url",
+  "threat": "malware_download",
+  "malware": "elf, hajime, mirai",
+  "asn": 11014,
+  "as_name": "CPS",
+  "reason": "IP geolocalizada en AR",
+  "source": "urlhaus",
+  "reference": "https://urlhaus.abuse.ch/url/4092732/",
+  "first_seen": "2026-12-05T08:05:11"
+ },
+ {
   "value": "https://tierraunder.com.ar/abrazo-simbolico-al-zivals-zivals-no-se-expropia/",
   "ioc_type": "url",
   "threat": "payload_delivery",
