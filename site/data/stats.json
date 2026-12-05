@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:18:39Z",
+ "generated_at": "2026-12-05T14:56:06Z",
  "totals": {
   "victims": 236,
   "victims_30d": 10,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 11,
-  "iocs": 72,
-  "iocs_7d": 26,
+  "iocs": 73,
+  "iocs_7d": 27,
   "iocs_prev_7d": 15
  },
  "timeline": [
@@ -268,12 +268,12 @@
    "count": 7
   },
   {
-   "name": "AS7303 Telecom Argentina S.A.",
+   "name": "AS11014 CPS",
    "count": 5
   },
   {
-   "name": "AS11014 CPS",
-   "count": 4
+   "name": "AS7303 Telecom Argentina S.A.",
+   "count": 5
   },
   {
    "name": "AS27823 Dattatec.com",
@@ -291,7 +291,7 @@
  "malware": [
   {
    "name": "hajime",
-   "count": 13
+   "count": 14
   },
   {
    "name": "Mozi",
