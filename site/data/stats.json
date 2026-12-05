@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:07:38Z",
+ "generated_at": "2026-12-05T20:59:32Z",
  "totals": {
   "victims": 236,
   "victims_30d": 10,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 11,
-  "iocs": 73,
-  "iocs_7d": 27,
+  "iocs": 74,
+  "iocs_7d": 28,
   "iocs_prev_7d": 15
  },
  "timeline": [
@@ -257,7 +257,7 @@
  "top_asns": [
   {
    "name": "AS10617 SION S.A",
-   "count": 7
+   "count": 8
   },
   {
    "name": "AS11514 Transdatos",
@@ -295,7 +295,7 @@
   },
   {
    "name": "Mozi",
-   "count": 11
+   "count": 12
   },
   {
    "name": "Unknown Loader",
