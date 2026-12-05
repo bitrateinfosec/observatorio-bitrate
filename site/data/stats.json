@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-04T23:06:41Z",
+ "generated_at": "2026-12-05T01:40:22Z",
  "totals": {
-  "victims": 234,
+  "victims": 236,
   "victims_30d": 10,
-  "victims_prev_30d": 13,
-  "victims_7d": 2,
+  "victims_prev_30d": 15,
+  "victims_7d": 4,
   "victims_prev_7d": 1,
   "groups": 78,
-  "groups_30d": 8,
-  "groups_prev_30d": 9,
+  "groups_30d": 6,
+  "groups_prev_30d": 11,
   "iocs": 71,
-  "iocs_7d": 27,
-  "iocs_prev_7d": 13
+  "iocs_7d": 25,
+  "iocs_prev_7d": 15
  },
  "timeline": [
   {
@@ -60,7 +60,7 @@
   },
   {
    "month": "2026-12",
-   "count": 1,
+   "count": 3,
    "partial": true
   }
  ],
@@ -71,7 +71,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 22
+   "count": 24
   },
   {
    "name": "lockbit3",
@@ -113,7 +113,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 18
+   "count": 20
   },
   {
    "name": "safepay",
@@ -151,7 +151,7 @@
  "top_groups_30d": [
   {
    "name": "thegentlemen",
-   "count": 3
+   "count": 5
   },
   {
    "name": "qilin",
@@ -197,7 +197,7 @@
   },
   {
    "name": "Finanzas",
-   "count": 17
+   "count": 18
   },
   {
    "name": "Sector público",
@@ -246,12 +246,12 @@
    "count": 7
   },
   {
-   "name": "Sector público",
+   "name": "Finanzas",
    "count": 6
   },
   {
-   "name": "Finanzas",
-   "count": 5
+   "name": "Sector público",
+   "count": 6
   }
  ],
  "top_asns": [

@@ -1,5 +1,15 @@
 [
  {
+  "id": "2546d0e4f6f4618d",
+  "name": "Banco de San Juan",
+  "group_name": "thegentlemen",
+  "sector": "Finanzas",
+  "website": "bancosanjuan.com",
+  "published": "2026-12-04T08:34:00",
+  "discovered": "2026-12-04T19:24:31",
+  "first_seen": "2026-12-05T01:40:20Z"
+ },
+ {
   "id": "4689bbf20736e2a6",
   "name": "Negofin SAECA",
   "group_name": "qilin",
@@ -8,6 +18,16 @@
   "published": "2026-12-03T00:00:00",
   "discovered": "2026-12-03T22:12:32",
   "first_seen": "2026-12-04T02:32:11Z"
+ },
+ {
+  "id": "3972afc6868dd9ce",
+  "name": "AMTRAM",
+  "group_name": "thegentlemen",
+  "sector": "Transporte y logística",
+  "website": "amtram.org.ar",
+  "published": "2026-12-02T05:44:50",
+  "discovered": "2026-12-04T19:34:35",
+  "first_seen": "2026-12-05T01:40:20Z"
  },
  {
   "id": "441a4ad0161d41ea",
