@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T03:03:51Z",
+ "generated_at": "2026-12-06T13:31:09Z",
  "totals": {
   "victims": 236,
   "victims_30d": 10,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 10,
-  "iocs": 74,
-  "iocs_7d": 24,
+  "iocs": 77,
+  "iocs_7d": 27,
   "iocs_prev_7d": 15
  },
  "timeline": [
@@ -302,12 +302,12 @@
    "count": 9
   },
   {
-   "name": "Unknown malware",
+   "name": "IClickFix",
    "count": 5
   },
   {
-   "name": "IClickFix",
-   "count": 4
+   "name": "Unknown malware",
+   "count": 5
   },
   {
    "name": "ClearFake",

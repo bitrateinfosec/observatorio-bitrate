@@ -1,5 +1,41 @@
 [
  {
+  "value": "fmtafi.com.ar",
+  "ioc_type": "domain",
+  "threat": "payload_delivery",
+  "malware": "StrelaStealer",
+  "asn": null,
+  "as_name": null,
+  "reason": "dominio .ar",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2076827/",
+  "first_seen": "2026-12-06T08:25:33"
+ },
+ {
+  "value": "mec-gualeguaychu.com.ar",
+  "ioc_type": "domain",
+  "threat": "payload_delivery",
+  "malware": "IClickFix",
+  "asn": null,
+  "as_name": null,
+  "reason": "dominio .ar",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2076600/",
+  "first_seen": "2026-12-06T07:20:15"
+ },
+ {
+  "value": "31.184.245.13:16596",
+  "ioc_type": "ip:port",
+  "threat": "botnet_cc",
+  "malware": "NjRAT",
+  "asn": 202422,
+  "as_name": "G-Core Labs S.A.",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2076559/",
+  "first_seen": "2026-12-06T06:00:02"
+ },
+ {
   "value": "216.244.199.249:57445",
   "ioc_type": "ip:port",
   "threat": "payload_delivery",
