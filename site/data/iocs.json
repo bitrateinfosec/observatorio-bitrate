@@ -1,5 +1,17 @@
 [
  {
+  "value": "infosis.soype.ar",
+  "ioc_type": "domain",
+  "threat": "payload_delivery",
+  "malware": "StrelaStealer",
+  "asn": null,
+  "as_name": null,
+  "reason": "dominio .ar",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2077308/",
+  "first_seen": "2026-12-06T13:31:01"
+ },
+ {
   "value": "fmtafi.com.ar",
   "ioc_type": "domain",
   "threat": "payload_delivery",

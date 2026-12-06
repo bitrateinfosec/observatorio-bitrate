@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-06T13:31:09Z",
+ "generated_at": "2026-12-06T21:53:42Z",
  "totals": {
-  "victims": 236,
-  "victims_30d": 10,
+  "victims": 237,
+  "victims_30d": 11,
   "victims_prev_30d": 13,
-  "victims_7d": 3,
+  "victims_7d": 4,
   "victims_prev_7d": 1,
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 10,
-  "iocs": 77,
-  "iocs_7d": 27,
+  "iocs": 78,
+  "iocs_7d": 28,
   "iocs_prev_7d": 15
  },
  "timeline": [
@@ -60,14 +60,14 @@
   },
   {
    "month": "2026-12",
-   "count": 3,
+   "count": 4,
    "partial": true
   }
  ],
  "top_groups": [
   {
    "name": "qilin",
-   "count": 41
+   "count": 42
   },
   {
    "name": "thegentlemen",
@@ -109,7 +109,7 @@
  "top_groups_12m": [
   {
    "name": "qilin",
-   "count": 33
+   "count": 34
   },
   {
    "name": "thegentlemen",
@@ -155,7 +155,7 @@
   },
   {
    "name": "qilin",
-   "count": 1
+   "count": 2
   },
   {
    "name": "puppeteer",
@@ -238,12 +238,12 @@
    "count": 10
   },
   {
-   "name": "Agro y alimentos",
+   "name": "Sin datos",
    "count": 8
   },
   {
-   "name": "Sin datos",
-   "count": 7
+   "name": "Agro y alimentos",
+   "count": 8
   },
   {
    "name": "Finanzas",
