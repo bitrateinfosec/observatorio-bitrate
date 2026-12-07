@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T21:53:42Z",
+ "generated_at": "2026-12-07T03:30:50Z",
  "totals": {
   "victims": 237,
   "victims_30d": 11,
@@ -9,9 +9,9 @@
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 10,
-  "iocs": 78,
-  "iocs_7d": 28,
-  "iocs_prev_7d": 15
+  "iocs": 99,
+  "iocs_7d": 39,
+  "iocs_prev_7d": 22
  },
  "timeline": [
   {
@@ -256,15 +256,15 @@
  ],
  "top_asns": [
   {
+   "name": "AS266702 MEGALINK S.R.L.",
+   "count": 28
+  },
+  {
    "name": "AS10617 SION S.A",
    "count": 8
   },
   {
    "name": "AS11514 Transdatos",
-   "count": 7
-  },
-  {
-   "name": "AS266702 MEGALINK S.R.L.",
    "count": 7
   },
   {
@@ -290,12 +290,12 @@
  ],
  "malware": [
   {
-   "name": "hajime",
-   "count": 14
+   "name": "Mozi",
+   "count": 33
   },
   {
-   "name": "Mozi",
-   "count": 12
+   "name": "hajime",
+   "count": 14
   },
   {
    "name": "Unknown Loader",
