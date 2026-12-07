@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T03:30:50Z",
+ "generated_at": "2026-12-07T15:23:22Z",
  "totals": {
   "victims": 237,
   "victims_30d": 11,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 10,
-  "iocs": 99,
-  "iocs_7d": 39,
+  "iocs": 103,
+  "iocs_7d": 43,
   "iocs_prev_7d": 22
  },
  "timeline": [
@@ -268,11 +268,11 @@
    "count": 7
   },
   {
-   "name": "AS11014 CPS",
-   "count": 5
+   "name": "AS7303 Telecom Argentina S.A.",
+   "count": 6
   },
   {
-   "name": "AS7303 Telecom Argentina S.A.",
+   "name": "AS11014 CPS",
    "count": 5
   },
   {
@@ -302,23 +302,23 @@
    "count": 9
   },
   {
-   "name": "IClickFix",
-   "count": 5
-  },
-  {
    "name": "Unknown malware",
-   "count": 5
+   "count": 6
   },
   {
    "name": "ClearFake",
-   "count": 4
+   "count": 5
+  },
+  {
+   "name": "IClickFix",
+   "count": 5
   },
   {
    "name": "Skimer",
    "count": 4
   },
   {
-   "name": "dakkatoni, Mozi",
+   "name": "StrelaStealer",
    "count": 3
   }
  ]
