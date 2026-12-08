@@ -1,5 +1,17 @@
 [
  {
+  "value": "31.184.245.13:17536",
+  "ioc_type": "ip:port",
+  "threat": "botnet_cc",
+  "malware": "NjRAT",
+  "asn": 202422,
+  "as_name": "G-Core Labs S.A.",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2080989/",
+  "first_seen": "2026-12-07T17:15:02"
+ },
+ {
   "value": "viversagrafica.com.ar",
   "ioc_type": "domain",
   "threat": "payload_delivery",

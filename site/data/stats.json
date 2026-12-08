@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:23:22Z",
+ "generated_at": "2026-12-08T05:02:01Z",
  "totals": {
   "victims": 237,
   "victims_30d": 11,
@@ -9,9 +9,9 @@
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 10,
-  "iocs": 103,
-  "iocs_7d": 43,
-  "iocs_prev_7d": 22
+  "iocs": 104,
+  "iocs_7d": 41,
+  "iocs_prev_7d": 24
  },
  "timeline": [
   {
@@ -280,11 +280,11 @@
    "count": 4
   },
   {
-   "name": "AS11664 Techtel LMDS Comunicaciones Interactivas S.A.",
+   "name": "AS202422 G-Core Labs S.A.",
    "count": 3
   },
   {
-   "name": "AS40861 Paradise Networks LLC",
+   "name": "AS11664 Techtel LMDS Comunicaciones Interactivas S.A.",
    "count": 3
   }
  ],
