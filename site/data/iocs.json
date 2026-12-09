@@ -1,5 +1,17 @@
 [
  {
+  "value": "complejobigua.com.ar",
+  "ioc_type": "domain",
+  "threat": "payload_delivery",
+  "malware": "IClickFix",
+  "asn": null,
+  "as_name": null,
+  "reason": "dominio .ar",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2085648/",
+  "first_seen": "2026-12-09T08:15:24"
+ },
+ {
   "value": "31.184.245.13:17536",
   "ioc_type": "ip:port",
   "threat": "botnet_cc",
