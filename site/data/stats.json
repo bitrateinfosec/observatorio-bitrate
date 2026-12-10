@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-09T21:00:26Z",
+ "generated_at": "2026-12-10T10:25:39Z",
  "totals": {
   "victims": 237,
   "victims_30d": 11,
-  "victims_prev_30d": 13,
-  "victims_7d": 4,
-  "victims_prev_7d": 1,
+  "victims_prev_30d": 12,
+  "victims_7d": 3,
+  "victims_prev_7d": 2,
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 10,
-  "iocs": 105,
+  "iocs": 107,
   "iocs_7d": 38,
-  "iocs_prev_7d": 26
+  "iocs_prev_7d": 27
  },
  "timeline": [
   {
@@ -109,7 +109,7 @@
  "top_groups_12m": [
   {
    "name": "qilin",
-   "count": 34
+   "count": 33
   },
   {
    "name": "thegentlemen",
@@ -276,12 +276,12 @@
    "count": 5
   },
   {
-   "name": "AS27823 Dattatec.com",
+   "name": "AS202422 G-Core Labs S.A.",
    "count": 4
   },
   {
-   "name": "AS202422 G-Core Labs S.A.",
-   "count": 3
+   "name": "AS27823 Dattatec.com",
+   "count": 4
   },
   {
    "name": "AS11664 Techtel LMDS Comunicaciones Interactivas S.A.",
@@ -302,11 +302,11 @@
    "count": 9
   },
   {
-   "name": "IClickFix",
-   "count": 6
+   "name": "Unknown malware",
+   "count": 7
   },
   {
-   "name": "Unknown malware",
+   "name": "IClickFix",
    "count": 6
   },
   {

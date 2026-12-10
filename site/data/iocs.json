@@ -1,5 +1,29 @@
 [
  {
+  "value": "198.23.177.158:8787",
+  "ioc_type": "ip:port",
+  "threat": "botnet_cc",
+  "malware": "Unknown malware",
+  "asn": 36352,
+  "as_name": "HostPapa",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2087524/",
+  "first_seen": "2026-12-10T05:13:19"
+ },
+ {
+  "value": "31.184.245.13:18891",
+  "ioc_type": "ip:port",
+  "threat": "botnet_cc",
+  "malware": "SeroRAT",
+  "asn": 202422,
+  "as_name": "G-Core Labs S.A.",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2087455/",
+  "first_seen": "2026-12-10T05:11:20"
+ },
+ {
   "value": "complejobigua.com.ar",
   "ioc_type": "domain",
   "threat": "payload_delivery",
