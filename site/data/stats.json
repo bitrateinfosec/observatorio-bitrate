@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T05:53:42Z",
+ "generated_at": "2026-12-11T23:31:44Z",
  "totals": {
   "victims": 237,
   "victims_30d": 11,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 10,
-  "iocs": 107,
-  "iocs_7d": 37,
+  "iocs": 124,
+  "iocs_7d": 54,
   "iocs_prev_7d": 26
  },
  "timeline": [
@@ -261,7 +261,7 @@
   },
   {
    "name": "AS10617 SION S.A",
-   "count": 8
+   "count": 22
   },
   {
    "name": "AS11514 Transdatos",
@@ -294,6 +294,10 @@
    "count": 33
   },
   {
+   "name": "Cobalt Strike",
+   "count": 18
+  },
+  {
    "name": "hajime",
    "count": 14
   },
@@ -316,10 +320,6 @@
   {
    "name": "Skimer",
    "count": 4
-  },
-  {
-   "name": "StrelaStealer",
-   "count": 3
   }
  ]
 }
