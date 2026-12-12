@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-11T23:31:44Z",
+ "generated_at": "2026-12-12T14:49:21Z",
  "totals": {
   "victims": 237,
-  "victims_30d": 11,
-  "victims_prev_30d": 12,
-  "victims_7d": 2,
-  "victims_prev_7d": 3,
+  "victims_30d": 10,
+  "victims_prev_30d": 13,
+  "victims_7d": 1,
+  "victims_prev_7d": 4,
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 10,
-  "iocs": 124,
+  "iocs": 125,
   "iocs_7d": 54,
-  "iocs_prev_7d": 26
+  "iocs_prev_7d": 25
  },
  "timeline": [
   {
@@ -151,7 +151,7 @@
  "top_groups_30d": [
   {
    "name": "thegentlemen",
-   "count": 5
+   "count": 4
   },
   {
    "name": "qilin",
@@ -264,12 +264,12 @@
    "count": 22
   },
   {
-   "name": "AS11514 Transdatos",
+   "name": "AS7303 Telecom Argentina S.A.",
    "count": 7
   },
   {
-   "name": "AS7303 Telecom Argentina S.A.",
-   "count": 6
+   "name": "AS11514 Transdatos",
+   "count": 7
   },
   {
    "name": "AS11014 CPS",
@@ -307,7 +307,7 @@
   },
   {
    "name": "Unknown malware",
-   "count": 7
+   "count": 8
   },
   {
    "name": "IClickFix",
