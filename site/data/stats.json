@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-12T14:49:21Z",
+ "generated_at": "2026-12-13T06:26:42Z",
  "totals": {
   "victims": 237,
   "victims_30d": 10,
-  "victims_prev_30d": 13,
+  "victims_prev_30d": 12,
   "victims_7d": 1,
-  "victims_prev_7d": 4,
+  "victims_prev_7d": 3,
   "groups": 78,
   "groups_30d": 6,
-  "groups_prev_30d": 10,
+  "groups_prev_30d": 9,
   "iocs": 125,
-  "iocs_7d": 54,
-  "iocs_prev_7d": 25
+  "iocs_7d": 51,
+  "iocs_prev_7d": 24
  },
  "timeline": [
   {
