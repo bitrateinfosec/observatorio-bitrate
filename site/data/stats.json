@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:07:08Z",
+ "generated_at": "2026-12-15T11:27:57Z",
  "totals": {
   "victims": 237,
   "victims_30d": 10,
@@ -10,8 +10,8 @@
   "groups_30d": 6,
   "groups_prev_30d": 9,
   "iocs": 125,
-  "iocs_7d": 47,
-  "iocs_prev_7d": 18
+  "iocs_7d": 21,
+  "iocs_prev_7d": 41
  },
  "timeline": [
   {
@@ -117,7 +117,7 @@
   },
   {
    "name": "safepay",
-   "count": 9
+   "count": 8
   },
   {
    "name": "dragonforce",
