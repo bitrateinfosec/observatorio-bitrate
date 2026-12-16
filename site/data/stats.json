@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:27:57Z",
+ "generated_at": "2026-12-16T05:57:34Z",
  "totals": {
   "victims": 237,
   "victims_30d": 10,
@@ -9,9 +9,9 @@
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 9,
-  "iocs": 125,
-  "iocs_7d": 21,
-  "iocs_prev_7d": 41
+  "iocs": 128,
+  "iocs_7d": 24,
+  "iocs_prev_7d": 37
  },
  "timeline": [
   {
@@ -265,7 +265,7 @@
   },
   {
    "name": "AS7303 Telecom Argentina S.A.",
-   "count": 7
+   "count": 9
   },
   {
    "name": "AS11514 Transdatos",
@@ -302,12 +302,12 @@
    "count": 14
   },
   {
-   "name": "Unknown Loader",
-   "count": 9
+   "name": "Unknown malware",
+   "count": 11
   },
   {
-   "name": "Unknown malware",
-   "count": 8
+   "name": "Unknown Loader",
+   "count": 9
   },
   {
    "name": "IClickFix",
