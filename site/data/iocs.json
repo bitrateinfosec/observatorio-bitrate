@@ -1,5 +1,17 @@
 [
  {
+  "value": "ttg.com.ar",
+  "ioc_type": "domain",
+  "threat": "payload_delivery",
+  "malware": "StrelaStealer",
+  "asn": null,
+  "as_name": null,
+  "reason": "dominio .ar",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2104646/",
+  "first_seen": "2026-12-17T13:47:22"
+ },
+ {
   "value": "31.184.245.13:14152",
   "ioc_type": "ip:port",
   "threat": "botnet_cc",

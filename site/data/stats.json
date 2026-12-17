@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:07:08Z",
+ "generated_at": "2026-12-17T19:01:22Z",
  "totals": {
   "victims": 237,
   "victims_30d": 8,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 9,
-  "iocs": 143,
-  "iocs_7d": 38,
+  "iocs": 144,
+  "iocs_7d": 39,
   "iocs_prev_7d": 36
  },
  "timeline": [
