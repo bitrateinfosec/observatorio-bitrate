@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:05:31Z",
+ "generated_at": "2026-12-17T05:53:56Z",
  "totals": {
   "victims": 237,
   "victims_30d": 8,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 9,
-  "iocs": 128,
-  "iocs_7d": 23,
+  "iocs": 142,
+  "iocs_7d": 37,
   "iocs_prev_7d": 36
  },
  "timeline": [
@@ -260,12 +260,12 @@
    "count": 28
   },
   {
-   "name": "AS10617 SION S.A",
-   "count": 22
+   "name": "AS7303 Telecom Argentina S.A.",
+   "count": 23
   },
   {
-   "name": "AS7303 Telecom Argentina S.A.",
-   "count": 9
+   "name": "AS10617 SION S.A",
+   "count": 22
   },
   {
    "name": "AS11514 Transdatos",
@@ -294,6 +294,10 @@
    "count": 33
   },
   {
+   "name": "Unknown malware",
+   "count": 19
+  },
+  {
    "name": "Cobalt Strike",
    "count": 18
   },
@@ -302,12 +306,12 @@
    "count": 14
   },
   {
-   "name": "Unknown malware",
-   "count": 11
-  },
-  {
    "name": "Unknown Loader",
    "count": 9
+  },
+  {
+   "name": "elf, ua-wget",
+   "count": 6
   },
   {
    "name": "IClickFix",
@@ -316,10 +320,6 @@
   {
    "name": "ClearFake",
    "count": 5
-  },
-  {
-   "name": "Skimer",
-   "count": 4
   }
  ]
 }
