@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:53:56Z",
+ "generated_at": "2026-12-17T13:07:08Z",
  "totals": {
   "victims": 237,
   "victims_30d": 8,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 9,
-  "iocs": 142,
-  "iocs_7d": 37,
+  "iocs": 143,
+  "iocs_7d": 38,
   "iocs_prev_7d": 36
  },
  "timeline": [
@@ -272,12 +272,12 @@
    "count": 7
   },
   {
-   "name": "AS11014 CPS",
+   "name": "AS202422 G-Core Labs S.A.",
    "count": 5
   },
   {
-   "name": "AS202422 G-Core Labs S.A.",
-   "count": 4
+   "name": "AS11014 CPS",
+   "count": 5
   },
   {
    "name": "AS27823 Dattatec.com",
