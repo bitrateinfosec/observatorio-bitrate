@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-16T17:15:12Z",
+ "generated_at": "2026-12-17T00:05:31Z",
  "totals": {
   "victims": 237,
-  "victims_30d": 10,
-  "victims_prev_30d": 12,
+  "victims_30d": 8,
+  "victims_prev_30d": 14,
   "victims_7d": 0,
-  "victims_prev_7d": 4,
+  "victims_prev_7d": 3,
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 9,
   "iocs": 128,
-  "iocs_7d": 24,
-  "iocs_prev_7d": 37
+  "iocs_7d": 23,
+  "iocs_prev_7d": 36
  },
  "timeline": [
   {
@@ -150,11 +150,11 @@
  ],
  "top_groups_30d": [
   {
-   "name": "thegentlemen",
-   "count": 4
+   "name": "qilin",
+   "count": 2
   },
   {
-   "name": "qilin",
+   "name": "thegentlemen",
    "count": 2
   },
   {
