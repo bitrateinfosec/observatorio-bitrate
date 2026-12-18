@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-17T23:38:49Z",
+ "generated_at": "2026-12-18T05:24:48Z",
  "totals": {
   "victims": 237,
   "victims_30d": 8,
   "victims_prev_30d": 14,
   "victims_7d": 0,
-  "victims_prev_7d": 3,
+  "victims_prev_7d": 2,
   "groups": 78,
   "groups_30d": 6,
   "groups_prev_30d": 9,
-  "iocs": 144,
-  "iocs_7d": 39,
-  "iocs_prev_7d": 36
+  "iocs": 145,
+  "iocs_7d": 38,
+  "iocs_prev_7d": 37
  },
  "timeline": [
   {
@@ -109,7 +109,7 @@
  "top_groups_12m": [
   {
    "name": "qilin",
-   "count": 32
+   "count": 31
   },
   {
    "name": "thegentlemen",
@@ -219,7 +219,7 @@
   },
   {
    "name": "Comercio",
-   "count": 14
+   "count": 13
   },
   {
    "name": "Salud",
@@ -318,7 +318,7 @@
    "count": 6
   },
   {
-   "name": "ClearFake",
+   "name": "StrelaStealer",
    "count": 5
   }
  ]
