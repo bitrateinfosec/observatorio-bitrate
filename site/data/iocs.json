@@ -1,5 +1,29 @@
 [
  {
+  "value": "http://181.29.223.225:27179/.i",
+  "ioc_type": "url",
+  "threat": "malware_download",
+  "malware": "arm, elf, hajime",
+  "asn": 7303,
+  "as_name": "Telecom Argentina S.A.",
+  "reason": "IP geolocalizada en AR",
+  "source": "urlhaus",
+  "reference": "https://urlhaus.abuse.ch/url/4238149/",
+  "first_seen": "2026-12-19T20:04:13"
+ },
+ {
+  "value": "http://190.111.112.94:35096/i",
+  "ioc_type": "url",
+  "threat": "malware_download",
+  "malware": "Mozi",
+  "asn": 11514,
+  "as_name": "Transdatos",
+  "reason": "IP geolocalizada en AR",
+  "source": "urlhaus",
+  "reference": "https://urlhaus.abuse.ch/url/4237724/",
+  "first_seen": "2026-12-19T18:41:31"
+ },
+ {
   "value": "http://190.111.112.94:35096/i",
   "ioc_type": "url",
   "threat": "payload_delivery",
