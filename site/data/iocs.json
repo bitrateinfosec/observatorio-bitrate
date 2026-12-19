@@ -1,5 +1,17 @@
 [
  {
+  "value": "http://190.111.112.94:35096/i",
+  "ioc_type": "url",
+  "threat": "payload_delivery",
+  "malware": "Mozi",
+  "asn": 11514,
+  "as_name": "Transdatos",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2110434/",
+  "first_seen": "2026-12-19T16:26:44"
+ },
+ {
   "value": "ecoconsult.com.ar",
   "ioc_type": "domain",
   "threat": "payload_delivery",

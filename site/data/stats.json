@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:09:46Z",
+ "generated_at": "2026-12-19T17:06:13Z",
  "totals": {
   "victims": 237,
   "victims_30d": 7,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 5,
   "groups_prev_30d": 10,
-  "iocs": 145,
-  "iocs_7d": 21,
+  "iocs": 146,
+  "iocs_7d": 22,
   "iocs_prev_7d": 53
  },
  "timeline": [
@@ -269,7 +269,7 @@
   },
   {
    "name": "AS11514 Transdatos",
-   "count": 7
+   "count": 8
   },
   {
    "name": "AS202422 G-Core Labs S.A.",
@@ -291,7 +291,7 @@
  "malware": [
   {
    "name": "Mozi",
-   "count": 33
+   "count": 34
   },
   {
    "name": "Unknown malware",
