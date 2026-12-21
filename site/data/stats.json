@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-20T23:35:04Z",
+ "generated_at": "2026-12-21T05:41:52Z",
  "totals": {
-  "victims": 237,
-  "victims_30d": 6,
-  "victims_prev_30d": 15,
-  "victims_7d": 0,
-  "victims_prev_7d": 1,
+  "victims": 238,
+  "victims_30d": 7,
+  "victims_prev_30d": 14,
+  "victims_7d": 1,
+  "victims_prev_7d": 0,
   "groups": 78,
-  "groups_30d": 4,
-  "groups_prev_30d": 11,
-  "iocs": 148,
-  "iocs_7d": 23,
-  "iocs_prev_7d": 51
+  "groups_30d": 5,
+  "groups_prev_30d": 10,
+  "iocs": 149,
+  "iocs_7d": 24,
+  "iocs_prev_7d": 47
  },
  "timeline": [
   {
@@ -60,7 +60,7 @@
   },
   {
    "month": "2026-12",
-   "count": 4,
+   "count": 5,
    "partial": true
   }
  ],
@@ -128,6 +128,10 @@
    "count": 4
   },
   {
+   "name": "n0n",
+   "count": 3
+  },
+  {
    "name": "lockbit5",
    "count": 3
   },
@@ -142,10 +146,6 @@
   {
    "name": "nova",
    "count": 3
-  },
-  {
-   "name": "n0n",
-   "count": 2
   }
  ],
  "top_groups_30d": [
@@ -156,6 +156,10 @@
   {
    "name": "thegentlemen",
    "count": 2
+  },
+  {
+   "name": "n0n",
+   "count": 1
   },
   {
    "name": "puppeteer",
@@ -230,12 +234,12 @@
    "count": 10
   },
   {
-   "name": "Servicios profesionales",
+   "name": "Sin datos",
    "count": 9
   },
   {
-   "name": "Sin datos",
-   "count": 8
+   "name": "Servicios profesionales",
+   "count": 9
   },
   {
    "name": "Agro y alimentos",
@@ -276,12 +280,12 @@
    "count": 5
   },
   {
-   "name": "AS27823 Dattatec.com",
+   "name": "AS11664 Techtel LMDS Comunicaciones Interactivas S.A.",
    "count": 4
   },
   {
-   "name": "AS11664 Techtel LMDS Comunicaciones Interactivas S.A.",
-   "count": 3
+   "name": "AS27823 Dattatec.com",
+   "count": 4
   }
  ],
  "malware": [
@@ -303,7 +307,7 @@
   },
   {
    "name": "Unknown Loader",
-   "count": 9
+   "count": 10
   },
   {
    "name": "elf, ua-wget",

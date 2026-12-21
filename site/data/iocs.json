@@ -1,5 +1,17 @@
 [
  {
+  "value": "http://181.117.210.47:8100/g.txt",
+  "ioc_type": "url",
+  "threat": "payload_delivery",
+  "malware": "Unknown Loader",
+  "asn": 11664,
+  "as_name": "Techtel LMDS Comunicaciones Interactivas S.A.",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2112356/",
+  "first_seen": "2026-12-21T01:30:34"
+ },
+ {
   "value": "http://181.29.223.225:27179/.i",
   "ioc_type": "url",
   "threat": "malware_download",
