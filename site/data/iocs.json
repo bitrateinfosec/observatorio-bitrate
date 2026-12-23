@@ -1,5 +1,17 @@
 [
  {
+  "value": "http://186.141.0.10:43251/Mozi.m",
+  "ioc_type": "url",
+  "threat": "payload_delivery",
+  "malware": "Mirai",
+  "asn": 22927,
+  "as_name": "Telefonica de Argentina",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2116355/",
+  "first_seen": "2026-12-23T06:17:39"
+ },
+ {
   "value": "http://181.15.244.186/",
   "ioc_type": "url",
   "threat": "malware_download",
