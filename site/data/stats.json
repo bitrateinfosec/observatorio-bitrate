@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-25T13:48:42Z",
+ "generated_at": "2026-12-25T19:50:40Z",
  "totals": {
-  "victims": 238,
-  "victims_30d": 6,
+  "victims": 240,
+  "victims_30d": 8,
   "victims_prev_30d": 11,
-  "victims_7d": 1,
-  "victims_prev_7d": 0,
+  "victims_7d": 2,
+  "victims_prev_7d": 1,
   "groups": 78,
   "groups_30d": 4,
   "groups_prev_30d": 7,
@@ -60,7 +60,7 @@
   },
   {
    "month": "2026-12",
-   "count": 5,
+   "count": 7,
    "partial": true
   }
  ],
@@ -71,7 +71,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 24
+   "count": 26
   },
   {
    "name": "lockbit3",
@@ -113,7 +113,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 20
+   "count": 22
   },
   {
    "name": "safepay",
@@ -150,11 +150,11 @@
  ],
  "top_groups_30d": [
   {
-   "name": "qilin",
-   "count": 2
+   "name": "thegentlemen",
+   "count": 4
   },
   {
-   "name": "thegentlemen",
+   "name": "qilin",
    "count": 2
   },
   {
@@ -193,7 +193,7 @@
   },
   {
    "name": "Finanzas",
-   "count": 18
+   "count": 20
   },
   {
    "name": "Sector público",
@@ -238,12 +238,12 @@
    "count": 9
   },
   {
-   "name": "Agro y alimentos",
+   "name": "Finanzas",
    "count": 8
   },
   {
-   "name": "Finanzas",
-   "count": 6
+   "name": "Agro y alimentos",
+   "count": 8
   },
   {
    "name": "Sector público",

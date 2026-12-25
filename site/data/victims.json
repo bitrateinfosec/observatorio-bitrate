@@ -10,6 +10,26 @@
   "first_seen": "2026-12-21T05:41:50Z"
  },
  {
+  "id": "7c431debf3b16335",
+  "name": "Banco Entre Rios",
+  "group_name": "thegentlemen",
+  "sector": "Finanzas",
+  "website": "bancoentrerios.com.ar",
+  "published": "2026-12-18T00:55:14",
+  "discovered": "2026-12-25T14:13:31",
+  "first_seen": "2026-12-25T19:50:38Z"
+ },
+ {
+  "id": "59f5bd6e00fae1e3",
+  "name": "Lean Industries",
+  "group_name": "thegentlemen",
+  "sector": "Finanzas",
+  "website": "leanindustries.com",
+  "published": "2026-12-17T09:48:41",
+  "discovered": "2026-12-25T14:18:40",
+  "first_seen": "2026-12-25T19:50:38Z"
+ },
+ {
   "id": "29e55a52eacdf696",
   "name": "Antonyan Miranda",
   "group_name": "qilin",
