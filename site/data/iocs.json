@@ -1,5 +1,41 @@
 [
  {
+  "value": "http://190.111.112.94:50433/i",
+  "ioc_type": "url",
+  "threat": "payload_delivery",
+  "malware": "Mozi",
+  "asn": 11514,
+  "as_name": "Transdatos",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2119662/",
+  "first_seen": "2026-12-25T03:54:22"
+ },
+ {
+  "value": "http://190.111.112.94:50433/Mozi.m",
+  "ioc_type": "url",
+  "threat": "payload_delivery",
+  "malware": "Mozi",
+  "asn": 11514,
+  "as_name": "Transdatos",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2119660/",
+  "first_seen": "2026-12-25T03:44:22"
+ },
+ {
+  "value": "http://190.111.112.94:50433/Mozi.6",
+  "ioc_type": "url",
+  "threat": "payload_delivery",
+  "malware": "Mozi",
+  "asn": 11514,
+  "as_name": "Transdatos",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2119659/",
+  "first_seen": "2026-12-25T03:44:21"
+ },
+ {
   "value": "http://186.141.0.10:43251/Mozi.m",
   "ioc_type": "url",
   "threat": "payload_delivery",

@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-24T22:55:54Z",
+ "generated_at": "2026-12-25T06:00:46Z",
  "totals": {
   "victims": 238,
   "victims_30d": 6,
-  "victims_prev_30d": 12,
+  "victims_prev_30d": 11,
   "victims_7d": 1,
   "victims_prev_7d": 0,
   "groups": 78,
   "groups_30d": 4,
-  "groups_prev_30d": 8,
-  "iocs": 153,
-  "iocs_7d": 25,
-  "iocs_prev_7d": 23
+  "groups_prev_30d": 7,
+  "iocs": 156,
+  "iocs_7d": 12,
+  "iocs_prev_7d": 37
  },
  "timeline": [
   {
@@ -117,7 +117,7 @@
   },
   {
    "name": "safepay",
-   "count": 8
+   "count": 6
   },
   {
    "name": "dragonforce",
@@ -211,7 +211,7 @@
  "sectors_12m": [
   {
    "name": "Industria",
-   "count": 17
+   "count": 16
   },
   {
    "name": "Comercio",
@@ -265,7 +265,7 @@
   },
   {
    "name": "AS11514 Transdatos",
-   "count": 10
+   "count": 13
   },
   {
    "name": "AS202422 G-Core Labs S.A.",
@@ -287,7 +287,7 @@
  "malware": [
   {
    "name": "Mozi",
-   "count": 36
+   "count": 39
   },
   {
    "name": "Unknown malware",
