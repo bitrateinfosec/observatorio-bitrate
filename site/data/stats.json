@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:50:40Z",
+ "generated_at": "2026-12-25T23:59:49Z",
  "totals": {
   "victims": 240,
   "victims_30d": 8,
@@ -9,8 +9,8 @@
   "groups": 78,
   "groups_30d": 4,
   "groups_prev_30d": 7,
-  "iocs": 156,
-  "iocs_7d": 12,
+  "iocs": 158,
+  "iocs_7d": 14,
   "iocs_prev_7d": 37
  },
  "timeline": [
@@ -257,7 +257,7 @@
   },
   {
    "name": "AS7303 Telecom Argentina S.A.",
-   "count": 26
+   "count": 27
   },
   {
    "name": "AS10617 SION S.A",

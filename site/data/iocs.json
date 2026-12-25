@@ -1,5 +1,29 @@
 [
  {
+  "value": "http://190.108.228.116:54215/i",
+  "ioc_type": "url",
+  "threat": "malware_download",
+  "malware": "backdoor, censys, hajime",
+  "asn": 27751,
+  "as_name": "Neunet S.A.",
+  "reason": "IP geolocalizada en AR",
+  "source": "urlhaus",
+  "reference": "https://urlhaus.abuse.ch/url/4336973/",
+  "first_seen": "2026-12-25T23:55:24"
+ },
+ {
+  "value": "http://186.136.251.45:12774/i",
+  "ioc_type": "url",
+  "threat": "malware_download",
+  "malware": "backdoor, censys, hajime",
+  "asn": 7303,
+  "as_name": "Telecom Argentina S.A.",
+  "reason": "IP geolocalizada en AR",
+  "source": "urlhaus",
+  "reference": "https://urlhaus.abuse.ch/url/4336944/",
+  "first_seen": "2026-12-25T23:55:16"
+ },
+ {
   "value": "http://190.111.112.94:50433/i",
   "ioc_type": "url",
   "threat": "payload_delivery",
