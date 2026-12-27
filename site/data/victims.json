@@ -1,5 +1,15 @@
 [
  {
+  "id": "a7fbed34aa00de18",
+  "name": "CONSULTADEUDA LANUS GOB ARG",
+  "group_name": "exodus",
+  "sector": "Sector público",
+  "website": "lanus.gob.ar",
+  "published": "2026-12-22T00:00:00",
+  "discovered": "2026-12-27T10:52:46",
+  "first_seen": "2026-12-27T18:52:49Z"
+ },
+ {
   "id": "4c914eb761887d90",
   "name": "Company #417",
   "group_name": "n0n",

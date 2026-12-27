@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-27T13:18:45Z",
+ "generated_at": "2026-12-27T18:52:53Z",
  "totals": {
-  "victims": 240,
-  "victims_30d": 8,
+  "victims": 241,
+  "victims_30d": 9,
   "victims_prev_30d": 11,
-  "victims_7d": 1,
+  "victims_7d": 2,
   "victims_prev_7d": 2,
-  "groups": 78,
-  "groups_30d": 4,
+  "groups": 79,
+  "groups_30d": 5,
   "groups_prev_30d": 7,
   "iocs": 158,
   "iocs_7d": 10,
@@ -60,7 +60,7 @@
   },
   {
    "month": "2026-12",
-   "count": 7,
+   "count": 8,
    "partial": true
   }
  ],
@@ -158,6 +158,10 @@
    "count": 2
   },
   {
+   "name": "exodus",
+   "count": 1
+  },
+  {
    "name": "n0n",
    "count": 1
   },
@@ -197,7 +201,7 @@
   },
   {
    "name": "Sector público",
-   "count": 16
+   "count": 17
   },
   {
    "name": "Otros",
@@ -247,7 +251,7 @@
   },
   {
    "name": "Sector público",
-   "count": 6
+   "count": 7
   }
  ],
  "top_asns": [
