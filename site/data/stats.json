@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27T23:55:32Z",
+ "generated_at": "2026-12-28T06:36:14Z",
  "totals": {
-  "victims": 241,
-  "victims_30d": 9,
+  "victims": 242,
+  "victims_30d": 10,
   "victims_prev_30d": 11,
-  "victims_7d": 2,
+  "victims_7d": 3,
   "victims_prev_7d": 2,
   "groups": 79,
   "groups_30d": 5,
@@ -60,7 +60,7 @@
   },
   {
    "month": "2026-12",
-   "count": 8,
+   "count": 9,
    "partial": true
   }
  ],
@@ -120,16 +120,16 @@
    "count": 6
   },
   {
+   "name": "n0n",
+   "count": 4
+  },
+  {
    "name": "dragonforce",
    "count": 4
   },
   {
    "name": "deadlock",
    "count": 4
-  },
-  {
-   "name": "n0n",
-   "count": 3
   },
   {
    "name": "lockbit5",
@@ -154,15 +154,15 @@
    "count": 4
   },
   {
+   "name": "n0n",
+   "count": 2
+  },
+  {
    "name": "qilin",
    "count": 2
   },
   {
    "name": "exodus",
-   "count": 1
-  },
-  {
-   "name": "n0n",
    "count": 1
   },
   {
@@ -181,7 +181,7 @@
   },
   {
    "name": "Salud",
-   "count": 24
+   "count": 25
   },
   {
    "name": "Agro y alimentos",
@@ -218,12 +218,12 @@
    "count": 16
   },
   {
-   "name": "Comercio",
+   "name": "Salud",
    "count": 13
   },
   {
-   "name": "Salud",
-   "count": 12
+   "name": "Comercio",
+   "count": 13
   },
   {
    "name": "Otros",
