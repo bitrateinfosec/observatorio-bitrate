@@ -1,5 +1,29 @@
 [
  {
+  "value": "http://190.111.112.94:50433/bin.sh",
+  "ioc_type": "url",
+  "threat": "payload_delivery",
+  "malware": "Mozi",
+  "asn": 11514,
+  "as_name": "Transdatos",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2129683/",
+  "first_seen": "2026-12-29T00:18:15"
+ },
+ {
+  "value": "181.84.228.98:3000",
+  "ioc_type": "ip:port",
+  "threat": "botnet_cc",
+  "malware": "Unknown malware",
+  "asn": 7303,
+  "as_name": "Telecom Argentina S.A.",
+  "reason": "IP geolocalizada en AR",
+  "source": "threatfox",
+  "reference": "https://threatfox.abuse.ch/ioc/2129667/",
+  "first_seen": "2026-12-29T00:08:32"
+ },
+ {
   "value": "http://190.108.228.116:54215/i",
   "ioc_type": "url",
   "threat": "malware_download",

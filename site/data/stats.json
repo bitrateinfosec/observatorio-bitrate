@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-28T19:01:52Z",
+ "generated_at": "2026-12-29T02:58:25Z",
  "totals": {
   "victims": 242,
-  "victims_30d": 10,
-  "victims_prev_30d": 11,
-  "victims_7d": 3,
-  "victims_prev_7d": 2,
+  "victims_30d": 9,
+  "victims_prev_30d": 12,
+  "victims_7d": 1,
+  "victims_prev_7d": 4,
   "groups": 79,
-  "groups_30d": 5,
-  "groups_prev_30d": 7,
-  "iocs": 158,
-  "iocs_7d": 10,
-  "iocs_prev_7d": 23
+  "groups_30d": 4,
+  "groups_prev_30d": 8,
+  "iocs": 160,
+  "iocs_7d": 8,
+  "iocs_prev_7d": 27
  },
  "timeline": [
   {
@@ -164,10 +164,6 @@
   {
    "name": "exodus",
    "count": 1
-  },
-  {
-   "name": "puppeteer",
-   "count": 1
   }
  ],
  "sectors": [
@@ -256,12 +252,12 @@
  ],
  "top_asns": [
   {
-   "name": "AS266702 MEGALINK S.R.L.",
+   "name": "AS7303 Telecom Argentina S.A.",
    "count": 28
   },
   {
-   "name": "AS7303 Telecom Argentina S.A.",
-   "count": 27
+   "name": "AS266702 MEGALINK S.R.L.",
+   "count": 28
   },
   {
    "name": "AS10617 SION S.A",
@@ -269,7 +265,7 @@
   },
   {
    "name": "AS11514 Transdatos",
-   "count": 13
+   "count": 14
   },
   {
    "name": "AS202422 G-Core Labs S.A.",
@@ -291,11 +287,11 @@
  "malware": [
   {
    "name": "Mozi",
-   "count": 39
+   "count": 40
   },
   {
    "name": "Unknown malware",
-   "count": 19
+   "count": 20
   },
   {
    "name": "Cobalt Strike",
