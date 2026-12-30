@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-29T21:13:37Z",
+ "generated_at": "2026-12-30T02:45:33Z",
  "totals": {
   "victims": 242,
   "victims_30d": 9,
-  "victims_prev_30d": 12,
-  "victims_7d": 1,
-  "victims_prev_7d": 4,
+  "victims_prev_30d": 11,
+  "victims_7d": 0,
+  "victims_prev_7d": 5,
   "groups": 79,
   "groups_30d": 4,
   "groups_prev_30d": 8,
@@ -117,7 +117,7 @@
   },
   {
    "name": "safepay",
-   "count": 6
+   "count": 5
   },
   {
    "name": "n0n",
@@ -214,12 +214,12 @@
    "count": 16
   },
   {
-   "name": "Salud",
+   "name": "Comercio",
    "count": 13
   },
   {
-   "name": "Comercio",
-   "count": 13
+   "name": "Salud",
+   "count": 12
   },
   {
    "name": "Otros",
