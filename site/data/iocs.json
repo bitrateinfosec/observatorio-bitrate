@@ -1,5 +1,17 @@
 [
  {
+  "value": "http://190.138.152.126:24849/.i",
+  "ioc_type": "url",
+  "threat": "malware_download",
+  "malware": "arm, elf, hajime",
+  "asn": 7303,
+  "as_name": "Telecom Argentina S.A.",
+  "reason": "IP geolocalizada en AR",
+  "source": "urlhaus",
+  "reference": "https://urlhaus.abuse.ch/url/4412741/",
+  "first_seen": "2026-12-31T18:41:17"
+ },
+ {
   "value": "128.90.106.39:2077",
   "ioc_type": "ip:port",
   "threat": "botnet_cc",
