@@ -1,23 +1,19 @@
 {
- "generated_at": "2026-12-31T23:37:35Z",
+ "generated_at": "2027-01-01T06:56:20Z",
  "totals": {
   "victims": 242,
   "victims_30d": 9,
   "victims_prev_30d": 9,
   "victims_7d": 0,
-  "victims_prev_7d": 5,
+  "victims_prev_7d": 4,
   "groups": 79,
   "groups_30d": 4,
   "groups_prev_30d": 7,
-  "iocs": 162,
-  "iocs_7d": 9,
-  "iocs_prev_7d": 25
+  "iocs": 164,
+  "iocs_7d": 11,
+  "iocs_prev_7d": 9
  },
  "timeline": [
-  {
-   "month": "2026-01",
-   "count": 3
-  },
   {
    "month": "2026-02",
    "count": 4
@@ -60,7 +56,11 @@
   },
   {
    "month": "2026-12",
-   "count": 9,
+   "count": 9
+  },
+  {
+   "month": "2027-01",
+   "count": 0,
    "partial": true
   }
  ],
@@ -265,7 +265,7 @@
   },
   {
    "name": "AS11514 Transdatos",
-   "count": 14
+   "count": 16
   },
   {
    "name": "AS202422 G-Core Labs S.A.",
@@ -287,7 +287,7 @@
  "malware": [
   {
    "name": "Mozi",
-   "count": 40
+   "count": 42
   },
   {
    "name": "Unknown malware",
